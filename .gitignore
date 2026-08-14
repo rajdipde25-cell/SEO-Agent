@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+frontend/dist/
+*.tsbuildinfo
+
+# Env
+.env
+.env.local
+.env.development
+.env.production
+*.env
+
+# Evidence storage
+evidence_data/
+backend/evidence_data/
+
+# DB
+*.sqlite3
+*.sqlite
+*.db
+wip.db
+dev.db
+seo_agent.db
+seo_platform.db
+
+# IDE
+.vscode/
+.idea/
+
+# Logs and Cache
+*.log
+.pytest_cache/
+
+# Test & Media Artifacts
+audit_screenshots/
+brag-output/
+brag-output-meta-ads/
+recovery/
+qa_shots/
+*.png
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,97 @@
+{
+  "website_count": 5,
+  "scan_id": "29c16280-d0d2-42a3-a9ca-5e5c31da8645",
+  "pages_crawled": 1,
+  "category_scores_count": 34,
+  "issues_count": 19,
+  "poem_entries_count": 19,
+  "ai_providers_count": 0,
+  "top_issues": [
+    {
+      "rule_id": "onpage_seo.meta_description_missing",
+      "severity": "medium",
+      "category": "On-Page SEO"
+    },
+    {
+      "rule_id": "technical_seo.canonical_missing",
+      "severity": "medium",
+      "category": "Technical SEO"
+    },
+    {
+      "rule_id": "security.missing_hsts",
+      "severity": "medium",
+      "category": "security"
+    },
+    {
+      "rule_id": "security.missing_csp",
+      "severity": "medium",
+      "category": "security"
+    },
+    {
+      "rule_id": "security.missing_xcto",
+      "severity": "low",
+      "category": "security"
+    },
+    {
+      "rule_id": "security.missing_xfo",
+      "severity": "low",
+      "category": "security"
+    },
+    {
+      "rule_id": "security.missing_refpol",
+      "severity": "low",
+      "category": "security"
+    },
+    {
+      "rule_id": "a11y.landmark-one-main",
+      "severity": "medium",
+      "category": "accessibility"
+    },
+    {
+      "rule_id": "a11y.region",
+      "severity": "medium",
+      "category": "accessibility"
+    },
+    {
+      "rule_id": "social.missing_open_graph",
+      "severity": "low",
+      "category": "social_preview"
+    }
+  ],
+  "scores_summary": {
+    "Content Quality": 97.6,
+    "E-E-A-T Signals": 97.5,
+    "On-Page SEO": 95.76,
+    "Technical SEO": 96.0,
+    "accessibility": 92.8,
+    "competitor_benchmark": 100.0,
+    "content_quality": 100.0,
+    "core_web_vitals": 100.0,
+    "crawl_budget": 100.0,
+    "duplicate_content": 100.0,
+    "eeat": 100.0,
+    "geo_ai_search": 100.0,
+    "image_seo": 100.0,
+    "internal_linking": 100.0,
+    "international_seo": 100.0,
+    "js_rendering": 100.0,
+    "local_seo": 98.58,
+    "mobile_usability": 100.0,
+    "onpage_seo": 100.0,
+    "performance": 98.72,
+    "schema_validation": 98.88,
+    "search_essentials": 100.0,
+    "security": 88.12,
+    "social_preview": 97.38,
+    "technical_seo": 100.0,
+    "overall_health": 98.64,
+    "technical_seo_score": 100.0,
+    "content_score": 100.0,
+    "google_compliance_score": 99.63,
+    "geo_readiness_score": 100.0,
+    "accessibility_score": 92.8,
+    "security_score": 88.12,
+    "performance_score": 99.36,
+    "eeat_score": 100.0
+  }
+}
